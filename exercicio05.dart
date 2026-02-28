@@ -1,5 +1,5 @@
 void saudar( String nome, { String titulo = 'Sr.', bool mostrarHora = false }) {
-  if (mostrarHora = true) {
+  if (mostrarHora == true) {
     print ('Hora atual: ${DateTime.now()}');
   }
   print('Olá, $titulo $nome $mostrarHora');
